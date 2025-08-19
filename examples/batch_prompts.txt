@@ -1,0 +1,10 @@
+Explain the benefits of using AWS Lambda for serverless applications.
+Describe the key components of an Amazon VPC and their purposes.
+What are the best practices for securing an S3 bucket?
+Create a CloudWatch alarm configuration for monitoring EC2 instance health.
+Explain the difference between IAM users, groups, and roles.
+How does Amazon RDS handle database backups and point-in-time recovery?
+Describe the architecture of an Application Load Balancer.
+What are the security considerations when using API Gateway?
+Explain the concept of AWS CloudFormation templates and their benefits.
+How does Amazon S3 handle versioning and lifecycle policies?

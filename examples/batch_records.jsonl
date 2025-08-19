@@ -1,0 +1,10 @@
+{"recordId": "BATCH0001", "modelInput": {"messages": [{"role": "user", "content": [{"text": "Explain the benefits of using AWS Lambda for serverless applications."}]}]}}
+{"recordId": "BATCH0002", "modelInput": {"messages": [{"role": "user", "content": [{"text": "Describe the key components of an Amazon VPC and their purposes."}]}]}}
+{"recordId": "BATCH0003", "modelInput": {"messages": [{"role": "user", "content": [{"text": "What are the best practices for securing an S3 bucket?"}]}]}}
+{"recordId": "BATCH0004", "modelInput": {"messages": [{"role": "user", "content": [{"text": "Create a CloudWatch alarm configuration for monitoring EC2 instance health."}]}]}}
+{"recordId": "BATCH0005", "modelInput": {"messages": [{"role": "user", "content": [{"text": "Explain the difference between IAM users, groups, and roles."}]}]}}
+{"recordId": "BATCH0006", "modelInput": {"messages": [{"role": "user", "content": [{"text": "How does Amazon RDS handle database backups and point-in-time recovery?"}]}]}}
+{"recordId": "BATCH0007", "modelInput": {"messages": [{"role": "user", "content": [{"text": "Describe the architecture of an Application Load Balancer."}]}]}}
+{"recordId": "BATCH0008", "modelInput": {"messages": [{"role": "user", "content": [{"text": "What are the security considerations when using API Gateway?"}]}]}}
+{"recordId": "BATCH0009", "modelInput": {"messages": [{"role": "user", "content": [{"text": "Explain the concept of AWS CloudFormation templates and their benefits."}]}]}}
+{"recordId": "BATCH0010", "modelInput": {"messages": [{"role": "user", "content": [{"text": "How does Amazon S3 handle versioning and lifecycle policies?"}]}]}}

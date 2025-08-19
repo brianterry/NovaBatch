@@ -1,0 +1,5 @@
+{"recordId": "SECURITY_001", "modelInput": {"messages": [{"role": "user", "content": [{"text": "Explain AWS IAM best practices"}]}], "system": [{"text": "You are a security and compliance expert."}]}}
+{"recordId": "SECURITY_002", "modelInput": {"messages": [{"role": "user", "content": [{"text": "Describe VPC peering configuration"}]}]}}
+{"recordId": "SECURITY_003", "modelInput": {"messages": [{"role": "user", "content": [{"text": "What are the benefits of AWS Organizations?"}]}]}}
+{"recordId": "SECURITY_004", "modelInput": {"messages": [{"role": "user", "content": [{"text": "How to implement least privilege access?"}]}]}}
+{"recordId": "SECURITY_005", "modelInput": {"messages": [{"role": "user", "content": [{"text": "Explain AWS CloudFormation drift detection"}]}]}}

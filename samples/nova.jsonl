@@ -1,0 +1,10 @@
+{"recordId": "RECORD000001", "modelInput": {"messages": [{"role": "user", "content": [{"text": "Explain what an Amazon VPC is and why you would use one."}]}]}}
+{"recordId": "RECORD000002", "modelInput": {"messages": [{"role": "user", "content": [{"text": "Generate a CloudFormation snippet to create a public S3 bucket with a bucket policy that allows public read access."}]}]}}
+{"recordId": "RECORD000003", "modelInput": {"messages": [{"role": "user", "content": [{"text": "Describe how to configure an IAM role for an EC2 instance to access DynamoDB."}]}]}}
+{"recordId": "RECORD000004", "modelInput": {"messages": [{"role": "user", "content": [{"text": "Provide a Terraform example to create an AWS Lambda function with an execution role and basic logging permissions."}]}]}}
+{"recordId": "RECORD000005", "modelInput": {"messages": [{"role": "user", "content": [{"text": "What are best practices for securing an API Gateway endpoint with Cognito User Pools?"}]}]}}
+{"recordId": "RECORD000006", "modelInput": {"messages": [{"role": "user", "content": [{"text": "Create a Route 53 hosted zone and an A record aliasing to an Application Load Balancer."}]}]}}
+{"recordId": "RECORD000007", "modelInput": {"messages": [{"role": "user", "content": [{"text": "Write a CloudWatch Logs metric filter and alarm for detecting AccessDenied errors."}]}]}}
+{"recordId": "RECORD000008", "modelInput": {"messages": [{"role": "user", "content": [{"text": "Generate an AWS Config rule that checks if S3 buckets have server-side encryption enabled."}]}]}}
+{"recordId": "RECORD000009", "modelInput": {"messages": [{"role": "user", "content": [{"text": "Explain the difference between Security Groups and Network ACLs with examples."}]}]}}
+{"recordId": "RECORD000010", "modelInput": {"messages": [{"role": "user", "content": [{"text": "Provide an example AWS Step Functions state machine that invokes a Lambda and handles errors with retries."}]}]}}

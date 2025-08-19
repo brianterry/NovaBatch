@@ -1,0 +1,5 @@
+{"recordId": "BATCH001", "modelInput": {"messages": [{"role": "user", "content": [{"text": "Explain AWS Lambda benefits"}]}], "system": [{"text": "You are an AWS solutions architect."}]}}
+{"recordId": "BATCH002", "modelInput": {"messages": [{"role": "user", "content": [{"text": "Describe VPC components"}]}], "system": [{"text": "You are an AWS solutions architect."}]}}
+{"recordId": "BATCH003", "modelInput": {"messages": [{"role": "user", "content": [{"text": "What are S3 security best practices?"}]}], "system": [{"text": "You are an AWS solutions architect."}]}}
+{"recordId": "BATCH004", "modelInput": {"messages": [{"role": "user", "content": [{"text": "How to configure CloudWatch alarms?"}]}], "system": [{"text": "You are an AWS solutions architect."}]}}
+{"recordId": "BATCH005", "modelInput": {"messages": [{"role": "user", "content": [{"text": "Explain IAM roles and policies"}]}], "system": [{"text": "You are an AWS solutions architect."}]}}

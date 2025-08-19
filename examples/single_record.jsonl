@@ -1,0 +1,1 @@
+{"recordId": "RECORD000001", "modelInput": {"messages": [{"role": "user", "content": [{"text": "Explain the difference between Security Groups and Network ACLs"}]}], "system": [{"text": "You are an AWS networking expert. Provide clear, practical examples."}]}}

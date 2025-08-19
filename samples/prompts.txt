@@ -1,0 +1,10 @@
+Explain what an Amazon VPC is and why you would use one.
+Generate a CloudFormation snippet to create a public S3 bucket with a bucket policy that allows public read access.
+Describe how to configure an IAM role for an EC2 instance to access DynamoDB.
+Provide a Terraform example to create an AWS Lambda function with an execution role and basic logging permissions.
+What are best practices for securing an API Gateway endpoint with Cognito User Pools?
+Create a Route 53 hosted zone and an A record aliasing to an Application Load Balancer.
+Write a CloudWatch Logs metric filter and alarm for detecting AccessDenied errors.
+Generate an AWS Config rule that checks if S3 buckets have server-side encryption enabled.
+Explain the difference between Security Groups and Network ACLs with examples.
+Provide an example AWS Step Functions state machine that invokes a Lambda and handles errors with retries.
